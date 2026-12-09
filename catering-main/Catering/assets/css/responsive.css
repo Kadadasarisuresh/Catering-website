@@ -1,0 +1,2150 @@
+/*========================================================
+        ROYAL FEAST CATERING SERVICES
+        COMPLETE RESPONSIVE CSS
+========================================================*/
+
+
+/*========================================================
+        GLOBAL RESPONSIVE FIX
+========================================================*/
+
+html,
+body{
+
+    width:100%;
+    max-width:100%;
+
+    margin:0;
+    padding:0;
+
+    overflow-x:hidden;
+
+}
+
+
+*,
+*::before,
+*::after{
+
+    box-sizing:border-box;
+
+}
+
+
+img{
+
+    max-width:100%;
+    height:auto;
+
+}
+
+
+.container{
+
+    width:min(92%,1320px);
+
+    margin-left:auto;
+    margin-right:auto;
+
+}
+
+
+/*========================================================
+        LARGE DESKTOP
+        1400px+
+========================================================*/
+
+@media(min-width:1400px){
+
+    .container{
+
+        max-width:1320px;
+
+    }
+
+}
+
+
+/*========================================================
+        LAPTOP
+        BELOW 1200px
+========================================================*/
+
+@media(max-width:1199px){
+
+    /*--------------------------------
+            HEADER
+    --------------------------------*/
+
+    .header .container{
+
+        width:94%;
+
+    }
+
+
+    .nav-menu{
+
+        gap:25px;
+
+    }
+
+
+    .nav-link{
+
+        font-size:.95rem;
+
+    }
+
+
+    .btn-contact{
+
+        padding:11px 22px;
+
+        font-size:16px;
+
+    }
+
+
+    /*--------------------------------
+            HERO
+    --------------------------------*/
+
+    .menu-hero-content h1{
+
+        font-size:38px;
+
+    }
+
+
+    .menu-hero-content p{
+
+        font-size:16px;
+
+    }
+
+
+    /*--------------------------------
+            MENU
+    --------------------------------*/
+
+    .menu-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:30px;
+
+    }
+
+
+    /*--------------------------------
+            SPECIAL MENU
+    --------------------------------*/
+
+    .special-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    }
+
+
+    /*--------------------------------
+            SIGNATURE
+    --------------------------------*/
+
+    .signature-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    }
+
+
+    /*--------------------------------
+            PROCESS
+    --------------------------------*/
+
+    .process-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    }
+
+
+    /*--------------------------------
+            TESTIMONIAL
+    --------------------------------*/
+
+    .testimonial-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    }
+
+
+    /*--------------------------------
+            CHEF
+    --------------------------------*/
+
+    .chef-wrapper{
+
+        grid-template-columns:
+        1fr 1fr;
+
+        gap:40px;
+
+    }
+
+
+    .chef-content h2{
+
+        font-size:2.5rem;
+
+    }
+
+
+    /*--------------------------------
+            BUFFET
+    --------------------------------*/
+
+    .buffet-wrapper{
+
+        grid-template-columns:
+        1fr 1fr;
+
+        gap:40px;
+
+    }
+
+
+    .buffet-content h2{
+
+        font-size:2.5rem;
+
+    }
+
+
+    /*--------------------------------
+            FOOTER
+    --------------------------------*/
+
+    .footer-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:40px;
+
+    }
+
+}
+
+
+/*========================================================
+        TABLET
+        BELOW 992px
+========================================================*/
+
+@media(max-width:991px){
+
+    /*--------------------------------
+            GLOBAL
+    --------------------------------*/
+
+    :root{
+
+        --header-height:80px;
+
+    }
+
+
+    body{
+
+        overflow-x:hidden;
+
+    }
+
+
+    .container{
+
+        width:92%;
+
+        max-width:none;
+
+    }
+
+
+    /*--------------------------------
+            HEADER
+    --------------------------------*/
+
+    .header{
+
+        width:100%;
+
+        left:0;
+        right:0;
+
+        background:
+        linear-gradient(
+            135deg,
+            var(--primary-dark),
+            var(--primary-color)
+        );
+
+    }
+
+
+    .header .container{
+
+        width:92%;
+
+    }
+
+
+    .navbar{
+
+        width:100%;
+
+        height:80px;
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:space-between;
+
+    }
+
+
+    /*--------------------------------
+            DESKTOP NAV
+    --------------------------------*/
+
+    .nav-menu{
+
+        display:none !important;
+
+    }
+
+
+    .contact-btn{
+
+        display:none;
+
+    }
+
+
+    /*--------------------------------
+            LOGO
+    --------------------------------*/
+
+    .logo{
+
+        display:flex;
+
+        align-items:center;
+
+        gap:10px;
+
+        max-width:calc(100% - 65px);
+
+        overflow:hidden;
+
+    }
+
+
+    .logo img{
+
+        width:55px;
+        height:55px;
+
+        flex-shrink:0;
+
+    }
+
+
+    .logo-text{
+
+        min-width:0;
+
+    }
+
+
+    .logo-text h2{
+
+        font-size:1.4rem;
+
+        white-space:nowrap;
+
+        overflow:hidden;
+
+        text-overflow:ellipsis;
+
+    }
+
+
+    .logo-text span{
+
+        font-size:.7rem;
+
+        white-space:nowrap;
+
+    }
+
+
+    /*--------------------------------
+            MOBILE TOGGLE
+    --------------------------------*/
+
+    .menu-toggle{
+
+        display:flex !important;
+
+        flex-shrink:0;
+
+        width:48px;
+
+        height:48px;
+
+        align-items:center;
+
+        justify-content:center;
+
+        padding:0;
+
+        margin:0;
+
+    }
+
+
+    .menu-toggle span{
+
+        background:#fff;
+
+    }
+
+
+    /*--------------------------------
+            MOBILE DRAWER
+    --------------------------------*/
+
+    .mobile-nav{
+
+        display:block;
+
+        width:330px;
+
+        max-width:88vw;
+
+    }
+
+
+    /*--------------------------------
+            HERO
+    --------------------------------*/
+
+    .menu-hero{
+
+        width:100%;
+
+        height:400px;
+
+        margin-top:var(--header-height);
+
+        overflow:hidden;
+
+    }
+
+
+    .menu-hero .container{
+
+        width:92%;
+
+    }
+
+
+    .menu-hero-content{
+
+        width:100%;
+
+        max-width:650px;
+
+        padding:0 15px;
+
+    }
+
+
+    .menu-hero-content h1{
+
+        font-size:36px;
+
+        line-height:1.2;
+
+        margin-bottom:20px;
+
+    }
+
+
+    .menu-hero-content p{
+
+        font-size:16px;
+
+        line-height:1.6;
+
+    }
+
+
+    /*--------------------------------
+            MENU
+    --------------------------------*/
+
+    .menu-section{
+
+        padding:80px 0;
+
+    }
+
+
+    .menu-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:25px;
+
+    }
+
+
+    .menu-card{
+
+        min-width:0;
+
+    }
+
+
+    .menu-card-image{
+
+        height:230px;
+
+    }
+
+
+    /*--------------------------------
+            SPECIAL
+    --------------------------------*/
+
+    .special-menu{
+
+        padding:80px 0;
+
+    }
+
+
+    .special-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:25px;
+
+    }
+
+
+    /*--------------------------------
+            BUFFET
+    --------------------------------*/
+
+    .buffet-wrapper{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+    }
+
+
+    .buffet-image{
+
+        width:100%;
+
+    }
+
+
+    .buffet-content h2{
+
+        font-size:2.5rem;
+
+    }
+
+
+    /*--------------------------------
+            CHEF
+    --------------------------------*/
+
+    .chef-wrapper{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+    }
+
+
+    .chef-content h2{
+
+        font-size:2.5rem;
+
+    }
+
+
+    /*--------------------------------
+            SIGNATURE
+    --------------------------------*/
+
+    .signature-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:25px;
+
+    }
+
+
+    /*--------------------------------
+            PROCESS
+    --------------------------------*/
+
+    .process-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:25px;
+
+    }
+
+
+    /*--------------------------------
+            TESTIMONIAL
+    --------------------------------*/
+
+    .testimonial-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:25px;
+
+    }
+
+
+    /*--------------------------------
+            FOOTER
+    --------------------------------*/
+
+    .footer{
+
+        padding-top:60px;
+
+    }
+
+
+    .footer-grid{
+
+        grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+        gap:35px;
+
+    }
+
+
+    .footer-newsletter{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+}
+
+
+/*========================================================
+        MOBILE
+        BELOW 768px
+========================================================*/
+
+@media(max-width:767px){
+
+    /*--------------------------------
+            GLOBAL
+    --------------------------------*/
+
+    :root{
+
+        --header-height:75px;
+
+    }
+
+
+    html,
+    body{
+
+        width:100%;
+
+        max-width:100%;
+
+        overflow-x:hidden;
+
+    }
+
+
+    .container{
+
+        width:90%;
+
+        max-width:100%;
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+    }
+
+
+    /*--------------------------------
+            HEADER
+    --------------------------------*/
+
+    .header{
+
+        height:var(--header-height);
+
+        width:100%;
+
+        max-width:100%;
+
+    }
+
+
+    .header .container{
+
+        width:90%;
+
+        max-width:100%;
+
+    }
+
+
+    .navbar{
+
+        width:100%;
+
+        height:75px;
+
+    }
+
+
+    /*--------------------------------
+            LOGO
+    --------------------------------*/
+
+    .logo{
+
+        gap:8px;
+
+        max-width:calc(100% - 55px);
+
+    }
+
+
+    .logo img{
+
+        width:45px;
+
+        height:45px;
+
+    }
+
+
+    .logo-text{
+
+        overflow:hidden;
+
+    }
+
+
+    .logo-text h2{
+
+        font-size:1.15rem;
+
+        line-height:1.1;
+
+        white-space:nowrap;
+
+        overflow:hidden;
+
+        text-overflow:ellipsis;
+
+    }
+
+
+    .logo-text span{
+
+        font-size:.58rem;
+
+        letter-spacing:1.5px;
+
+        white-space:nowrap;
+
+    }
+
+
+    /*--------------------------------
+            MOBILE TOGGLE
+    --------------------------------*/
+
+    .menu-toggle{
+
+        display:flex !important;
+
+        width:44px;
+
+        height:44px;
+
+        flex-shrink:0;
+
+    }
+
+
+    .menu-toggle span{
+
+        width:25px;
+
+        height:3px;
+
+        background:#fff;
+
+    }
+
+
+    /*--------------------------------
+            MOBILE NAV
+    --------------------------------*/
+
+    .mobile-nav{
+
+        width:300px;
+
+        max-width:85vw;
+
+        padding:25px;
+
+    }
+
+
+    /*--------------------------------
+            HERO
+    --------------------------------*/
+
+    .menu-hero{
+
+        width:100%;
+
+        height:430px;
+
+        margin-top:var(--header-height);
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+        overflow:hidden;
+
+        background-position:center;
+
+    }
+
+
+    .menu-hero .container{
+
+        width:90%;
+
+        padding:0;
+
+    }
+
+
+    .menu-hero-content{
+
+        width:100%;
+
+        max-width:100%;
+
+        padding:0 5px;
+
+        text-align:center;
+
+    }
+
+
+    .menu-hero-content h1{
+
+        font-size:32px;
+
+        line-height:1.2;
+
+        margin-bottom:18px;
+
+    }
+
+
+    .menu-hero-content p{
+
+        font-size:15px;
+
+        line-height:1.6;
+
+        margin-bottom:20px;
+
+    }
+
+
+    .breadcrumb{
+
+        gap:8px;
+
+        margin-top:20px;
+
+        flex-wrap:wrap;
+
+    }
+
+
+    /*--------------------------------
+            SECTION TITLE
+    --------------------------------*/
+
+    .section-title{
+
+        width:100%;
+
+        max-width:100%;
+
+        padding:0 5px;
+
+        margin-top:0;
+
+        margin-bottom:45px;
+
+    }
+
+
+    .section-title span{
+
+        font-size:12px;
+
+        letter-spacing:1.5px;
+
+    }
+
+
+    .section-title h2{
+
+        font-size:27px;
+
+        line-height:1.3;
+
+        margin-bottom:15px;
+
+    }
+
+
+    .section-title p{
+
+        font-size:15px;
+
+        line-height:1.7;
+
+    }
+
+
+    /*--------------------------------
+            MENU SECTION
+    --------------------------------*/
+
+    .menu-section{
+
+        padding:70px 0;
+
+        width:100%;
+
+        overflow:hidden;
+
+    }
+
+
+    .menu-grid{
+
+        width:100%;
+
+        grid-template-columns:1fr;
+
+        gap:25px;
+
+    }
+
+
+    .menu-card{
+
+        width:100%;
+
+        max-width:100%;
+
+        min-width:0;
+
+        border-radius:18px;
+
+    }
+
+
+    .menu-card-image{
+
+        width:100%;
+
+        height:230px;
+
+    }
+
+
+    .menu-card-image img{
+
+        width:100% !important;
+
+        height:100% !important;
+
+        object-fit:cover;
+
+    }
+
+
+    .menu-content{
+
+        padding:22px;
+
+    }
+
+
+    .menu-content h3{
+
+        font-size:1.35rem;
+
+    }
+
+
+    .menu-content li{
+
+        font-size:14px;
+
+    }
+
+
+    /*--------------------------------
+            CATEGORY
+    --------------------------------*/
+
+    .menu-category{
+
+        margin-bottom:70px;
+
+    }
+
+
+    .category-title{
+
+        margin-bottom:40px;
+
+    }
+
+
+    .category-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .category-title p{
+
+        font-size:15px;
+
+        line-height:1.7;
+
+    }
+
+
+    /*--------------------------------
+            SPECIAL MENU
+    --------------------------------*/
+
+    .special-menu{
+
+        padding:70px 0;
+
+    }
+
+
+    .special-grid{
+
+        width:100%;
+
+        grid-template-columns:1fr;
+
+        gap:25px;
+
+        margin-top:40px;
+
+    }
+
+
+    .special-card{
+
+        width:100%;
+
+    }
+
+
+    .special-image img{
+
+        height:240px;
+
+    }
+
+
+    .special-content{
+
+        padding:25px;
+
+    }
+
+
+    .special-content h3{
+
+        font-size:1.7rem;
+
+    }
+
+
+    /*--------------------------------
+            BUFFET
+    --------------------------------*/
+
+    .premium-buffet{
+
+        padding:70px 0;
+
+    }
+
+
+    .buffet-wrapper{
+
+        width:100%;
+
+        grid-template-columns:1fr;
+
+        gap:35px;
+
+    }
+
+
+    .buffet-image img{
+
+        width:100%;
+
+        border-radius:18px;
+
+    }
+
+
+    .buffet-content h2{
+
+        font-size:2.2rem;
+
+        line-height:1.3;
+
+    }
+
+
+    .buffet-content p{
+
+        font-size:15px;
+
+    }
+
+
+    .buffet-features{
+
+        grid-template-columns:1fr;
+
+        gap:15px;
+
+    }
+
+
+    /*--------------------------------
+            CHEF
+    --------------------------------*/
+
+    .chef-special{
+
+        padding:70px 0;
+
+    }
+
+
+    .chef-wrapper{
+
+        width:100%;
+
+        grid-template-columns:1fr;
+
+        gap:35px;
+
+    }
+
+
+    .chef-image{
+
+        width:100%;
+
+    }
+
+
+    .chef-image img{
+
+        width:100%;
+
+        border-radius:18px;
+
+    }
+
+
+    .chef-badge{
+
+        right:15px;
+
+        bottom:15px;
+
+        padding:12px 18px;
+
+    }
+
+
+    .chef-badge h3{
+
+        font-size:1.4rem;
+
+    }
+
+
+    .chef-content h2{
+
+        font-size:2.2rem;
+
+        line-height:1.3;
+
+    }
+
+
+    .chef-content p{
+
+        font-size:15px;
+
+    }
+
+
+    .chef-list{
+
+        width:100%;
+
+    }
+
+
+    .chef-list li{
+
+        padding:15px;
+
+        gap:12px;
+
+    }
+
+
+    /*--------------------------------
+            SIGNATURE MENU
+    --------------------------------*/
+
+    .signature-menu{
+
+        padding:70px 0;
+
+    }
+
+
+    .signature-grid{
+
+        grid-template-columns:1fr;
+
+        gap:25px;
+
+        margin-top:40px;
+
+    }
+
+
+    .signature-card{
+
+        width:100%;
+
+    }
+
+
+    .signature-card img{
+
+        height:230px;
+
+    }
+
+
+    /*--------------------------------
+            PROCESS
+    --------------------------------*/
+
+    .process-section{
+
+        padding:70px 0;
+
+    }
+
+
+    .process-grid{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+        margin-top:40px;
+
+    }
+
+
+    .process-card{
+
+        padding:30px 20px;
+
+    }
+
+
+    /*--------------------------------
+            TESTIMONIAL
+    --------------------------------*/
+
+    .menu-testimonials{
+
+        padding:70px 0;
+
+    }
+
+
+    .testimonial-grid{
+
+        grid-template-columns:1fr;
+
+        gap:25px;
+
+        margin-top:40px;
+
+    }
+
+
+    .testimonial-card{
+
+        padding:30px 22px;
+
+    }
+
+
+    /*--------------------------------
+            CTA
+    --------------------------------*/
+
+    .menu-cta{
+
+        padding:80px 0;
+
+    }
+
+
+    .menu-cta-content{
+
+        width:100%;
+
+        max-width:100%;
+
+        padding:0 5px;
+
+    }
+
+
+    .menu-cta-content span{
+
+        font-size:12px;
+
+        padding:10px 20px;
+
+    }
+
+
+    .menu-cta-content h2{
+
+        font-size:2.2rem;
+
+        line-height:1.3;
+
+    }
+
+
+    .menu-cta-content p{
+
+        font-size:15px;
+
+        line-height:1.7;
+
+    }
+
+
+    .menu-cta-buttons{
+
+        width:100%;
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+    .btn-primary,
+    .btn-outline{
+
+        width:100%;
+
+        max-width:100%;
+
+    }
+
+
+    /*--------------------------------
+            CUSTOM MENU
+    --------------------------------*/
+
+    .custom-menu-section{
+
+        width:100%;
+
+        padding:70px 0;
+
+        padding-left:0;
+
+        padding-right:0;
+
+        overflow:hidden;
+
+    }
+
+
+    .custom-menu-content{
+
+        width:100%;
+
+        max-width:100%;
+
+        padding:0 10px;
+
+    }
+
+
+    .custom-menu-icon{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:25px;
+
+    }
+
+
+    .custom-menu-content h2{
+
+        font-size:2rem;
+
+        line-height:1.3;
+
+    }
+
+
+    .custom-menu-content p{
+
+        font-size:15px;
+
+        line-height:1.7;
+
+    }
+
+
+    .custom-menu-features{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        align-items:flex-start;
+
+        width:max-content;
+
+        max-width:100%;
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+    }
+
+
+    .custom-menu-buttons{
+
+        width:100%;
+
+        flex-direction:column;
+
+        gap:12px;
+
+    }
+
+
+    .custom-menu-btn,
+    .custom-menu-outline{
+
+        width:100%;
+
+        max-width:100%;
+
+    }
+
+
+    /*--------------------------------
+            FOOTER
+    --------------------------------*/
+
+    .footer{
+
+        width:100%;
+
+        padding-top:60px;
+
+        overflow:hidden;
+
+    }
+
+
+    .footer-grid{
+
+        width:100%;
+
+        grid-template-columns:1fr;
+
+        gap:35px;
+
+    }
+
+
+    .footer-logo img{
+
+        width:55px;
+
+        height:55px;
+
+    }
+
+
+    .footer-logo-text h2{
+
+        font-size:1.5rem;
+
+    }
+
+
+    .footer-social{
+
+        flex-wrap:wrap;
+
+    }
+
+
+    .footer-social a{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+
+    .footer-newsletter{
+
+        width:100%;
+
+        padding:25px 0;
+
+    }
+
+
+    .footer-btn{
+
+        width:100%;
+
+    }
+
+
+    .footer-bottom{
+
+        width:100%;
+
+    }
+
+
+    .footer-bottom .container{
+
+        width:90%;
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        text-align:center;
+
+        gap:15px;
+
+        padding:20px 0;
+
+    }
+
+
+    .footer-policy{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+
+    /*--------------------------------
+            BACK TO TOP
+    --------------------------------*/
+
+    .back-to-top{
+
+        width:48px;
+
+        height:48px;
+
+        right:15px;
+
+        bottom:15px;
+
+        font-size:17px;
+
+    }
+
+}
+
+
+/*========================================================
+        SMALL MOBILE
+        BELOW 480px
+========================================================*/
+
+@media(max-width:480px){
+
+    /*--------------------------------
+            HEADER
+    --------------------------------*/
+
+    .header .container{
+
+        width:92%;
+
+    }
+
+
+    .navbar{
+
+        height:75px;
+
+    }
+
+
+    .logo{
+
+        gap:7px;
+
+        max-width:calc(100% - 52px);
+
+    }
+
+
+    .logo img{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+
+    .logo-text h2{
+
+        font-size:1rem;
+
+    }
+
+
+    .logo-text span{
+
+        display:none;
+
+    }
+
+
+    .menu-toggle{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+
+    /*--------------------------------
+            HERO
+    --------------------------------*/
+
+    .menu-hero{
+
+        height:400px;
+
+    }
+
+
+    .menu-hero-content h1{
+
+        font-size:27px;
+
+    }
+
+
+    .menu-hero-content p{
+
+        font-size:14px;
+
+        line-height:1.6;
+
+    }
+
+
+    /*--------------------------------
+            SECTION TITLE
+    --------------------------------*/
+
+    .section-title{
+
+        margin-bottom:35px;
+
+    }
+
+
+    .section-title span{
+
+        font-size:11px;
+
+    }
+
+
+    .section-title h2{
+
+        font-size:24px;
+
+    }
+
+
+    /*--------------------------------
+            MENU
+    --------------------------------*/
+
+    .menu-section{
+
+        padding:60px 0;
+
+    }
+
+
+    .menu-card-image{
+
+        height:210px;
+
+    }
+
+
+    .menu-content{
+
+        padding:20px;
+
+    }
+
+
+    .menu-content h3{
+
+        font-size:1.25rem;
+
+    }
+
+
+    .menu-content li{
+
+        font-size:13px;
+
+        padding:8px 0 8px 23px;
+
+    }
+
+
+    /*--------------------------------
+            SPECIAL
+    --------------------------------*/
+
+    .special-menu{
+
+        padding:60px 0;
+
+    }
+
+
+    .special-content{
+
+        padding:20px;
+
+    }
+
+
+    .special-content h3{
+
+        font-size:1.5rem;
+
+    }
+
+
+    .special-image img{
+
+        height:210px;
+
+    }
+
+
+    /*--------------------------------
+            BUFFET
+    --------------------------------*/
+
+    .premium-buffet{
+
+        padding:60px 0;
+
+    }
+
+
+    .buffet-content h2{
+
+        font-size:2rem;
+
+    }
+
+
+    /*--------------------------------
+            CHEF
+    --------------------------------*/
+
+    .chef-special{
+
+        padding:60px 0;
+
+    }
+
+
+    .chef-content h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .chef-badge{
+
+        right:10px;
+
+        bottom:10px;
+
+        padding:10px 14px;
+
+    }
+
+
+    .chef-badge h3{
+
+        font-size:1.2rem;
+
+    }
+
+
+    /*--------------------------------
+            SIGNATURE
+    --------------------------------*/
+
+    .signature-menu{
+
+        padding:60px 0;
+
+    }
+
+
+    .signature-card img{
+
+        height:210px;
+
+    }
+
+
+    /*--------------------------------
+            PROCESS
+    --------------------------------*/
+
+    .process-section{
+
+        padding:60px 0;
+
+    }
+
+
+    .process-card{
+
+        padding:25px 18px;
+
+    }
+
+
+    .process-icon{
+
+        width:75px;
+
+        height:75px;
+
+        font-size:27px;
+
+    }
+
+
+    /*--------------------------------
+            TESTIMONIAL
+    --------------------------------*/
+
+    .menu-testimonials{
+
+        padding:60px 0;
+
+    }
+
+
+    .testimonial-card{
+
+        padding:25px 18px;
+
+    }
+
+
+    /*--------------------------------
+            CTA
+    --------------------------------*/
+
+    .menu-cta{
+
+        padding:65px 0;
+
+    }
+
+
+    .menu-cta-content h2{
+
+        font-size:1.9rem;
+
+    }
+
+
+    /*--------------------------------
+            CUSTOM MENU
+    --------------------------------*/
+
+    .custom-menu-section{
+
+        padding:60px 0;
+
+    }
+
+
+    .custom-menu-content h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .custom-menu-content p{
+
+        font-size:14px;
+
+    }
+
+
+    /*--------------------------------
+            MOBILE NAV
+    --------------------------------*/
+
+    .mobile-nav{
+
+        width:280px;
+
+        max-width:85vw;
+
+        padding:25px;
+
+    }
+
+
+    /*--------------------------------
+            FOOTER
+    --------------------------------*/
+
+    .footer-brand p{
+
+        font-size:.9rem;
+
+    }
+
+
+    .footer-box h3{
+
+        font-size:1.1rem;
+
+    }
+
+}
+
+
+/*========================================================
+        VERY SMALL MOBILE
+        BELOW 360px
+========================================================*/
+
+@media(max-width:359px){
+
+    .logo img{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+
+    .logo-text h2{
+
+        font-size:.9rem;
+
+    }
+
+
+    .menu-toggle{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+
+    .menu-hero-content h1{
+
+        font-size:24px;
+
+    }
+
+
+    .menu-hero-content p{
+
+        font-size:13px;
+
+    }
+
+
+    .section-title h2{
+
+        font-size:22px;
+
+    }
+
+}
+
+
+/*========================================================
+        LANDSCAPE MOBILE
+========================================================*/
+
+@media(max-height:500px) and (orientation:landscape){
+
+    .mobile-nav{
+
+        overflow-y:auto;
+
+        max-height:100vh;
+
+    }
+
+
+    .menu-hero{
+
+        min-height:420px;
+
+        height:auto;
+
+        padding:80px 0;
+
+    }
+
+}

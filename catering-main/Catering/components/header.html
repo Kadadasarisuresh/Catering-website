@@ -1,0 +1,393 @@
+<header class="header">
+
+    <div class="container">
+
+        <nav class="navbar">
+
+            <!--=========================================
+                    LOGO
+            =========================================-->
+
+            <a href="index.html" class="logo">
+
+                <img src="assets/images/logo.png"
+                     alt="Catering Logo">
+
+                <div class="logo-text">
+
+                    <h2>Royal Feast</h2>
+
+                    <span>Catering Services</span>
+
+                </div>
+
+            </a>
+
+
+            <!--=========================================
+                    DESKTOP MENU
+            =========================================-->
+
+            <ul class="nav-menu">
+
+                <!-- HOME -->
+
+                <li class="nav-item">
+
+                    <a href="index.html"
+                       class="nav-link">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <!-- ABOUT -->
+
+                <li class="nav-item">
+
+                    <a href="about.html"
+                       class="nav-link">
+
+                        About
+
+                    </a>
+
+                </li>
+
+
+                <!-- SERVICES -->
+
+                <li class="nav-item">
+
+                    <a href="services.html"
+                       class="nav-link">
+
+                        Services
+
+                    </a>
+
+                </li>
+
+
+                <!-- GALLERY -->
+
+                <li class="nav-item">
+
+                    <a href="gallery.html"
+                       class="nav-link">
+
+                        Gallery
+
+                    </a>
+
+                </li>
+
+
+                <!--=========================================
+                        MENU POPUP NAV ITEM
+                =========================================-->
+
+                <li class="nav-item menu-popup-item">
+
+                    <!-- Hidden Checkbox -->
+
+                    <input type="checkbox"
+                           id="menuPopupToggle"
+                           class="menu-popup-toggle">
+
+
+                    <!-- Menu Button -->
+
+                    <label for="menuPopupToggle"
+                           class="nav-link menu-popup-trigger">
+
+                        Menu
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </label>
+
+
+                    <!--=====================================
+                            MENU POPUP
+                    ======================================-->
+
+                    <div class="menu-popup">
+
+                        <div class="menu-popup-header">
+
+                            <span>
+                                Choose Menu
+                            </span>
+
+                            <label for="menuPopupToggle"
+                                   class="menu-popup-close">
+
+                                <i class="fa-solid fa-xmark"></i>
+
+                            </label>
+
+                        </div>
+
+
+                        <div class="menu-popup-options">
+
+
+                            <!-- VEG MENU -->
+
+                            <a href="menu.html"
+                               class="menu-option veg-option">
+
+                                <div class="menu-option-icon">
+
+                                    <i class="fa-solid fa-leaf"></i>
+
+                                </div>
+
+
+                                <div class="menu-option-content">
+
+                                    <h3>
+                                        Veg Menu
+                                    </h3>
+
+                                    <p>
+                                        Pure vegetarian dishes
+                                    </p>
+
+                                </div>
+
+
+                                <i class="fa-solid fa-arrow-right menu-option-arrow"></i>
+
+                            </a>
+
+
+
+                            <!-- NON VEG MENU -->
+
+                            <a href="menu1.html"
+                               class="menu-option nonveg-option">
+
+                                <div class="menu-option-icon">
+
+                                    <i class="fa-solid fa-drumstick-bite"></i>
+
+                                </div>
+
+
+                                <div class="menu-option-content">
+
+                                    <h3>
+                                        Non-Veg Menu
+                                    </h3>
+
+                                    <p>
+                                        Delicious non-vegetarian dishes
+                                    </p>
+
+                                </div>
+
+
+                                <i class="fa-solid fa-arrow-right menu-option-arrow"></i>
+
+                            </a>
+
+
+                        </div>
+
+                    </div>
+
+                </li>
+
+            </ul>
+
+
+            <!--=========================================
+                    CONTACT BUTTON
+            =========================================-->
+
+            <div class="contact-btn">
+
+                <a href="contact.html"
+                   class="btn-contact">
+
+                    Contact Us
+
+                </a>
+
+            </div>
+
+
+            <!--=========================================
+                    MOBILE MENU BUTTON
+            =========================================-->
+
+            <button type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open Menu"
+                    aria-expanded="false">
+
+                <span></span>
+
+                <span></span>
+
+                <span></span>
+
+            </button>
+
+
+        </nav>
+
+    </div>
+
+
+    <!--=========================================
+            MOBILE OVERLAY
+    =========================================-->
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+    <!--=========================================
+            MOBILE NAVIGATION DRAWER
+    =========================================-->
+
+    <div class="mobile-nav"
+         id="mobileNav">
+
+        <!-- MOBILE LOGO -->
+
+        <div class="mobile-logo">
+
+            <img src="assets/images/logo.png"
+                 alt="Catering Logo">
+
+            <div class="mobile-logo-text">
+
+                <h3>Royal Feast</h3>
+
+                <span>Catering Services</span>
+
+            </div>
+
+        </div>
+
+
+        <ul>
+
+            <!-- HOME -->
+
+            <li>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+
+            <!-- ABOUT -->
+
+            <li>
+
+                <a href="about.html">
+
+                    About
+
+                </a>
+
+            </li>
+
+
+            <!-- SERVICES -->
+
+            <li>
+
+                <a href="services.html">
+
+                    Services
+
+                </a>
+
+            </li>
+
+
+            <!-- GALLERY -->
+
+            <li>
+
+                <a href="gallery.html">
+
+                    Gallery
+
+                </a>
+
+            </li>
+
+
+            <!-- MENU DROPDOWN -->
+
+            <li class="mobile-dropdown">
+
+                <button type="button"
+                        class="mobile-dropdown-btn">
+
+                    <span>Menu</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+                <ul class="mobile-submenu">
+
+                    <li>
+
+                        <a href="menu.html">
+
+                            Veg Menu
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="menu1.html">
+
+                            Non-Veg Menu
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </li>
+
+
+            <!-- CONTACT -->
+
+            <li class="mobile-contact">
+
+                <a href="contact.html"
+                   class="btn-contact">
+
+                    Contact Us
+
+                </a>
+
+            </li>
+
+
+        </ul>
+
+    </div>
+
+</header>

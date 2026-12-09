@@ -1,0 +1,1867 @@
+/*==============================
+        HEADER
+===============================*/
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary-dark),
+        var(--primary-color)
+    );
+    z-index: 9999;
+    transition: var(--transition-normal);
+}
+
+.header.scrolled{
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary-dark),
+        var(--primary-color)
+    );
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: var(--shadow-md);
+}
+
+
+/*==============================
+        CONTAINER
+===============================*/
+
+.header .container{
+    width: min(var(--container-width),92%);
+    margin: auto;
+}
+
+
+/*==============================
+        NAVBAR
+===============================*/
+
+.navbar{
+    width:100%;
+    height:var(--header-height);
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    position:relative;
+}
+
+
+/*==============================
+          LOGO
+===============================*/
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+    text-decoration:none;
+
+    flex-shrink:0;
+
+}
+
+.logo img{
+
+    width:60px;
+    height:60px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    transition:var(--transition-normal);
+
+}
+
+.logo:hover img{
+
+    transform:rotate(-5deg) scale(1.05);
+
+}
+
+.logo-text{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.logo-text h2{
+
+    margin:0;
+
+    font-family:#ffffff;
+
+    font-size:1.7rem;
+
+    color:#fff;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+}
+
+.logo-text span{
+
+    font-size:.80rem;
+
+    color:var(--secondary-dark);
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+
+/*==============================
+        NAVIGATION
+===============================*/
+
+.nav-menu{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex:1;
+
+    list-style:none;
+
+    gap:38px;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.nav-item{
+
+    position:relative;
+
+}
+
+/*=========================================
+        NAVIGATION LINKS
+=========================================*/
+
+.nav-link{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    padding:10px 0;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    font-family:var(--body-font);
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:all .3s ease;
+
+}
+
+
+/*=========================================
+        HOVER
+=========================================*/
+
+.nav-link:hover{
+
+    color:#C8A14D;
+
+}
+
+
+/*=========================================
+        ACTIVE LINK
+=========================================*/
+
+.nav-link.active{
+
+    color:#C8A14D !important;
+
+}
+
+
+/*=========================================
+        ACTIVE UNDERLINE
+=========================================*/
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:0;
+
+    height:3px;
+
+    background:#C8A14D;
+
+    border-radius:10px;
+
+    transition:width .35s ease;
+
+}
+
+
+/* ACTIVE UNDERLINE */
+
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+
+/* HOVER UNDERLINE */
+
+.nav-link:hover::after{
+
+    width:100%;
+
+}
+/*==============================
+        DROPDOWN ICON
+===============================*/
+
+.dropdown-toggle i{
+
+    font-size:12px;
+
+    transition:var(--transition-fast);
+
+}
+
+.dropdown:hover .dropdown-toggle i{
+
+    transform:rotate(180deg);
+
+}
+
+
+/*==============================
+        CONTACT BUTTON
+===============================*/
+
+.contact-btn{
+
+    list-style:none;
+
+    margin-left:25px;
+
+}
+
+.btn-contact{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-decoration:none;
+
+    padding:10px 20px;
+
+    border-radius:var(--radius-pill);
+
+    background: #C8A14D;
+
+    color:var(--primary-color);
+
+    font-weight:600;
+
+    font-size:17px;
+
+    transition:var(--transition-normal);
+
+    box-shadow:var(--shadow-maroon);
+
+}
+
+.btn-contact:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--shadow-gold);
+
+}
+
+
+/*=========================================
+        MOBILE MENU BUTTON
+=========================================*/
+
+.menu-toggle{
+
+    display:none;
+
+    width:48px;
+    height:48px;
+
+    border:none;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    padding:8px;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    z-index:1005;
+
+}
+
+
+.menu-toggle span{
+
+    display:block;
+
+    width:30px;
+    height:3px;
+
+    background:#fff;
+
+    border-radius:5px;
+
+    transition:.35s ease;
+
+}
+
+
+/*=========================================
+        HAMBURGER ACTIVE
+=========================================*/
+
+.menu-toggle.active span:nth-child(1){
+
+    transform:
+    translateY(9px)
+    rotate(45deg);
+
+}
+
+
+.menu-toggle.active span:nth-child(2){
+
+    opacity:0;
+
+    transform:scale(0);
+
+}
+
+
+.menu-toggle.active span:nth-child(3){
+
+    transform:
+    translateY(-9px)
+    rotate(-45deg);
+
+}
+
+
+/*=========================================
+        MOBILE NAV DEFAULT
+=========================================*/
+
+.mobile-nav{
+
+    display:none;
+
+}
+
+
+/*=========================================
+        TABLET / MOBILE
+=========================================*/
+
+@media(max-width:991px){
+
+    .navbar{
+
+        position:relative;
+
+        min-height:80px;
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:space-between;
+
+    }
+
+
+    /* Hide desktop menu */
+
+    .nav-menu{
+
+        display:none !important;
+
+    }
+
+
+    /* Hide contact button */
+
+    .contact-btn{
+
+        display:none;
+
+    }
+
+
+    /* Show hamburger */
+
+    .menu-toggle{
+
+        display:flex;
+
+        margin-left:auto;
+
+    }
+
+
+    /*=====================================
+            MOBILE NAV
+    =====================================*/
+
+    .mobile-nav{
+
+        display:block;
+
+    }
+
+
+    /*=====================================
+            MOBILE LIST
+    =====================================*/
+
+    .mobile-nav ul{
+
+        list-style:none;
+
+        margin:0;
+
+        padding:15px 20px 25px;
+
+    }
+
+
+    .mobile-nav li{
+
+        width:100%;
+
+        border-bottom:
+        1px solid
+        rgba(109,7,26,.10);
+
+    }
+
+
+    .mobile-nav li:last-child{
+
+        border-bottom:none;
+
+    }
+
+
+    /*=====================================
+            MOBILE LINKS
+    =====================================*/
+
+    .mobile-nav li > a{
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:space-between;
+
+        width:100%;
+
+        padding:16px 8px;
+
+        color:var(--primary-dark);
+
+        font-size:16px;
+
+        font-weight:600;
+
+        transition:.3s ease;
+
+    }
+
+
+    .mobile-nav li > a:hover{
+
+        color:var(--secondary-dark);
+
+        padding-left:14px;
+
+    }
+
+
+    /*=====================================
+            MOBILE DROPDOWN BUTTON
+    =====================================*/
+
+    .mobile-dropdown-btn{
+
+        width:100%;
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:space-between;
+
+        padding:16px 8px;
+
+        border:none;
+
+        background:transparent;
+
+        color:var(--primary-dark);
+
+        font-family:var(--body-font);
+
+        font-size:16px;
+
+        font-weight:600;
+
+        text-align:left;
+
+        cursor:pointer;
+
+    }
+
+
+    .mobile-dropdown-btn:hover{
+
+        color:var(--secondary-dark);
+
+    }
+
+
+    /*=====================================
+            CONTACT
+    =====================================*/
+
+    .mobile-contact{
+
+        padding-top:15px;
+
+    }
+
+
+    .mobile-contact .btn-contact{
+
+        width:100%;
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+        padding:14px 20px;
+
+        border-radius:50px;
+
+        background:var(--gradient-gold);
+
+        color:var(--primary-dark);
+
+        font-weight:700;
+
+    }
+
+}
+
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+    .navbar{
+
+        min-height:75px;
+
+    }
+
+
+    .menu-toggle{
+
+        width:45px;
+
+        height:45px;
+
+    }
+
+
+    .menu-toggle span{
+
+        width:28px;
+
+        height:3px;
+
+    }
+
+
+    .mobile-nav ul{
+
+        padding:
+        10px 16px 20px;
+
+    }
+
+
+    .mobile-nav li > a,
+    .mobile-dropdown-btn{
+
+        padding:14px 6px;
+
+        font-size:15px;
+
+    }
+
+}
+/*=========================================
+        HEADER SCROLLED
+=========================================*/
+
+.header.scrolled .logo-text h2{
+
+    color:var(--primary-color);
+
+}
+
+.header.scrolled .nav-link{
+
+    color:var(--text-dark);
+
+}
+
+.header.scrolled .nav-link:hover{
+
+    color:var(--primary-color);
+
+}
+
+.header.scrolled .btn-contact{
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+
+/*=========================================
+        CONTACT BUTTON EFFECT
+=========================================*/
+
+.btn-contact{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn-contact::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-100%;
+
+    top:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.20);
+
+    transform:skewX(-25deg);
+
+    transition:.6s;
+
+}
+
+.btn-contact:hover::before{
+
+    left:120%;
+
+}
+
+
+/*=========================================
+        LOGO ANIMATION
+=========================================*/
+
+.logo img{
+
+    transition:.4s ease;
+
+}
+
+.logo:hover img{
+
+    transform:rotate(-6deg) scale(1.08);
+
+}
+
+.logo:hover .logo-text h2{
+
+    color:var(--secondary-dark);
+
+}
+
+
+/*=========================================
+        MENU ICON ROTATE
+=========================================*/
+
+.dropdown:hover .dropdown-toggle i{
+
+    transform:rotate(180deg);
+
+    color:var(--secondary-color);
+
+}
+
+
+/*=========================================
+        DESKTOP ONLY
+=========================================*/
+
+@media(min-width:992px){
+
+    .mobile-nav{
+
+        display:none !important;
+
+    }
+
+}
+
+
+
+/*=========================================
+            MOBILE OVERLAY
+=========================================*/
+
+.mobile-overlay{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:var(--transition-normal);
+
+    z-index:9998;
+
+}
+
+.mobile-overlay.active{
+
+    opacity:1;
+    visibility:visible;
+
+}
+
+
+
+/*=========================================
+            MOBILE DRAWER
+=========================================*/
+
+.mobile-nav{
+
+    position:fixed;
+
+    top:0;
+    right:-100%;
+
+    width:330px;
+
+    max-width:90%;
+
+    height:100vh;
+
+    background:var(--cream-light);
+
+    overflow-y:auto;
+
+    transition:.45s ease;
+
+    box-shadow:-10px 0 40px rgba(0,0,0,.15);
+
+    z-index:9999;
+
+    padding:30px;
+
+}
+
+.mobile-nav.active{
+
+    right:0;
+
+}
+
+
+
+/*=========================================
+            MOBILE LOGO
+=========================================*/
+
+.mobile-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:35px;
+
+}
+
+.mobile-logo img{
+
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+}
+
+.mobile-logo h3{
+
+    color:var(--primary-color);
+
+    font-family:var(--heading-font);
+
+    font-size:1.4rem;
+
+    margin:0;
+
+}
+
+.mobile-logo span{
+
+    display:block;
+
+    font-size:.75rem;
+
+    color:var(--secondary-dark);
+
+}
+
+
+
+/*=========================================
+            MOBILE MENU
+=========================================*/
+
+.mobile-nav ul{
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.mobile-nav ul li{
+
+    border-bottom:1px solid var(--border-light);
+
+}
+
+.mobile-nav ul li:last-child{
+
+    border:none;
+
+}
+
+
+
+/*=========================================
+        MOBILE LINKS
+=========================================*/
+
+.mobile-nav ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    width:100%;
+
+    padding:16px 0;
+
+    text-decoration:none;
+
+    color:var(--text-dark);
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:var(--transition-fast);
+
+}
+
+.mobile-nav ul li a:hover{
+
+    color:var(--primary-color);
+
+    padding-left:10px;
+
+}
+
+
+
+/*=========================================
+        MOBILE CONTACT BUTTON
+=========================================*/
+
+.mobile-contact{
+
+    margin-top:30px;
+
+}
+
+.mobile-contact .btn-contact{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+/*=========================================
+        SCROLLBAR
+=========================================*/
+
+.mobile-nav::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+.mobile-nav::-webkit-scrollbar-thumb{
+
+    background:var(--secondary-color);
+
+    border-radius:20px;
+
+}
+
+.mobile-nav::-webkit-scrollbar-track{
+
+    background:var(--cream);
+
+}
+
+/*=========================================
+        MENU TOGGLE BUTTON
+=========================================*/
+
+.menu-toggle{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    z-index: 10001;
+    transition: var(--transition-normal);
+}
+
+.menu-toggle span{
+    width: 28px;
+    height: 3px;
+    background: var(--primary-color);
+    border-radius: 50px;
+    margin: 3px 0;
+    transition: .35s ease;
+}
+
+
+/*=========================================
+        HAMBURGER TO CLOSE ICON
+=========================================*/
+
+.menu-toggle.active span:nth-child(1){
+    transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2){
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3){
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+
+/*=========================================
+        BODY SCROLL LOCK
+=========================================*/
+
+body.menu-open{
+    overflow: hidden;
+    height: 100vh;
+}
+
+
+/*=========================================
+        MOBILE DROPDOWN BUTTON
+=========================================*/
+
+.mobile-dropdown-btn{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:16px 0;
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    color:var(--text-dark);
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    font-family:var(--body-font);
+
+    transition:var(--transition-fast);
+
+}
+
+.mobile-dropdown-btn:hover{
+
+    color:var(--primary-color);
+
+}
+
+
+/*=========================================
+        DROPDOWN ARROW
+=========================================*/
+
+.mobile-dropdown-btn i{
+
+    transition:.35s ease;
+
+}
+
+.mobile-dropdown.active .mobile-dropdown-btn i{
+
+    transform:rotate(180deg);
+
+}
+
+
+/*=========================================
+        SUB MENU
+=========================================*/
+
+.mobile-submenu{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .4s ease;
+
+    padding-left:18px;
+
+}
+
+.mobile-dropdown.active .mobile-submenu{
+
+    max-height:500px;
+
+}
+
+.mobile-submenu li{
+
+    border:none !important;
+
+}
+
+.mobile-submenu li a{
+
+    padding:12px 0;
+
+    font-size:.95rem;
+
+    font-weight:500;
+
+    color:var(--text-light);
+
+}
+
+.mobile-submenu li a:hover{
+
+    color:var(--secondary-dark);
+
+    padding-left:8px;
+
+}
+
+
+/*=========================================
+        MOBILE DRAWER SHADOW
+=========================================*/
+
+.mobile-nav{
+
+    border-left:3px solid var(--secondary-color);
+
+}
+
+
+/*=========================================
+        CONTACT BUTTON
+=========================================*/
+
+.mobile-contact{
+
+    padding-top:25px;
+
+}
+
+.mobile-contact .btn-contact{
+
+    width:100%;
+
+}
+
+
+/*=========================================
+        MENU HOVER EFFECT
+=========================================*/
+
+.mobile-nav a,
+.mobile-dropdown-btn{
+
+    position:relative;
+
+}
+
+.mobile-nav a::before,
+.mobile-dropdown-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-15px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:4px;
+
+    height:0;
+
+    border-radius:50px;
+
+    background:var(--secondary-color);
+
+    transition:.3s;
+
+}
+
+.mobile-nav a:hover::before,
+.mobile-dropdown-btn:hover::before{
+
+    height:24px;
+
+}
+/*=========================================
+        MENU POPUP
+=========================================*/
+
+.menu-popup-item{
+
+    position:relative;
+
+}
+
+
+/*=========================================
+        HIDE CHECKBOX
+=========================================*/
+
+.menu-popup-toggle{
+
+    display:none;
+
+}
+
+
+/*=========================================
+        MENU TRIGGER
+=========================================*/
+
+.menu-popup-trigger{
+
+    cursor:pointer;
+
+    user-select:none;
+
+}
+
+
+/*=========================================
+        MENU ARROW
+=========================================*/
+
+.menu-popup-trigger i{
+
+    font-size:11px;
+
+    margin-left:4px;
+
+    transition:.35s ease;
+
+}
+
+
+/*=========================================
+        ARROW ROTATION
+=========================================*/
+
+.menu-popup-toggle:checked
+~ .menu-popup-trigger i{
+
+    transform:rotate(180deg);
+
+    color:#C8A14D;
+
+}
+
+
+/*=========================================
+        POPUP
+=========================================*/
+
+.menu-popup{
+
+    position:absolute;
+
+    top:calc(100% + 18px);
+
+    left:50%;
+
+    transform:
+        translateX(-50%)
+        translateY(-10px)
+        scale(.96);
+
+    width:380px;
+
+    background:rgba(255,255,255,.98);
+
+    backdrop-filter:blur(20px);
+
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(200,161,77,.35);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.22),
+        0 5px 20px rgba(109,7,26,.12);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:
+        opacity .35s ease,
+        transform .35s ease,
+        visibility .35s ease;
+
+    z-index:10000;
+
+}
+
+
+/*=========================================
+        POPUP ACTIVE
+=========================================*/
+
+.menu-popup-toggle:checked
+~ .menu-popup{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+    transform:
+        translateX(-50%)
+        translateY(0)
+        scale(1);
+
+}
+
+
+/*=========================================
+        POPUP HEADER
+=========================================*/
+
+.menu-popup-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:5px 5px 15px;
+
+    margin-bottom:10px;
+
+    border-bottom:1px solid
+        rgba(109,7,26,.12);
+
+}
+
+
+/*=========================================
+        POPUP TITLE
+=========================================*/
+
+.menu-popup-header span{
+
+    font-family:var(--heading-font);
+
+    font-size:1.25rem;
+
+    font-weight:700;
+
+    color:var(--primary-dark);
+
+}
+
+
+/*=========================================
+        CLOSE BUTTON
+=========================================*/
+
+.menu-popup-close{
+
+    width:32px;
+
+    height:32px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(109,7,26,.08);
+
+    color:var(--primary-dark);
+
+    cursor:pointer;
+
+    transition:.3s ease;
+
+}
+
+
+.menu-popup-close:hover{
+
+    background:var(--primary-color);
+
+    color:#fff;
+
+    transform:rotate(90deg);
+
+}
+
+
+/*=========================================
+        OPTIONS
+=========================================*/
+
+.menu-popup-options{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+
+/*=========================================
+        MENU OPTION
+=========================================*/
+
+.menu-option{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px;
+
+    border-radius:15px;
+
+    text-decoration:none;
+
+    background:#fff;
+
+    border:1px solid
+        rgba(109,7,26,.10);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+
+    overflow:hidden;
+
+}
+
+
+/*=========================================
+        OPTION HOVER
+=========================================*/
+
+.menu-option:hover{
+
+    transform:translateX(5px);
+
+    border-color:#C8A14D;
+
+    box-shadow:
+        0 10px 25px rgba(109,7,26,.12);
+
+}
+
+
+/*=========================================
+        ICON
+=========================================*/
+
+.menu-option-icon{
+
+    width:52px;
+
+    height:52px;
+
+    min-width:52px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    font-size:21px;
+
+    transition:.3s ease;
+
+}
+
+
+/*=========================================
+        VEG ICON
+=========================================*/
+
+.veg-option .menu-option-icon{
+
+    background:
+        linear-gradient(
+            135deg,
+            #e8f5e9,
+            #c8e6c9
+        );
+
+    color:#2e7d32;
+
+}
+
+
+/*=========================================
+        NON VEG ICON
+=========================================*/
+
+.nonveg-option .menu-option-icon{
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff1e8,
+            #f7d1bd
+        );
+
+    color:#9b321d;
+
+}
+
+
+/*=========================================
+        OPTION CONTENT
+=========================================*/
+
+.menu-option-content{
+
+    flex:1;
+
+}
+
+
+/*=========================================
+        OPTION TITLE
+=========================================*/
+
+.menu-option-content h3{
+
+    margin:0 0 4px;
+
+    font-family:var(--heading-font);
+
+    font-size:1.15rem;
+
+    color:var(--primary-dark);
+
+}
+
+
+/*=========================================
+        OPTION DESCRIPTION
+=========================================*/
+
+.menu-option-content p{
+
+    margin:0;
+
+    font-family:var(--body-font);
+
+    font-size:.82rem;
+
+    color:var(--text-light);
+
+}
+
+
+/*=========================================
+        ARROW
+=========================================*/
+
+.menu-option-arrow{
+
+    color:#C8A14D;
+
+    font-size:15px;
+
+    transition:.3s ease;
+
+}
+
+
+/*=========================================
+        ARROW HOVER
+=========================================*/
+
+.menu-option:hover .menu-option-arrow{
+
+    transform:translateX(5px);
+
+}
+
+
+/*=========================================
+        ICON HOVER
+=========================================*/
+
+.veg-option:hover .menu-option-icon{
+
+    transform:scale(1.08) rotate(-5deg);
+
+}
+
+
+.nonveg-option:hover .menu-option-icon{
+
+    transform:scale(1.08) rotate(5deg);
+
+}
+
+
+/*=========================================
+        GOLD TOP LINE
+=========================================*/
+
+.menu-popup::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:12%;
+
+    width:76%;
+
+    height:3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #C8A14D,
+            transparent
+        );
+
+    border-radius:20px;
+
+}
+
+
+/*=========================================
+        SMALL ARROW ABOVE POPUP
+=========================================*/
+
+.menu-popup::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:-8px;
+
+    left:50%;
+
+    width:16px;
+
+    height:16px;
+
+    background:#fff;
+
+    border-left:1px solid
+        rgba(200,161,77,.35);
+
+    border-top:1px solid
+        rgba(200,161,77,.35);
+
+    transform:translateX(-50%) rotate(45deg);
+
+}
+/*=========================================
+        MOBILE MENU POPUP
+=========================================*/
+
+@media(max-width:991px){
+
+    .menu-popup-item{
+
+        width:100%;
+
+    }
+
+
+    .menu-popup-trigger{
+
+        width:100%;
+
+        justify-content:space-between;
+
+    }
+
+
+    .menu-popup{
+
+        position:relative;
+
+        top:auto;
+
+        left:auto;
+
+        width:100%;
+
+        margin-top:5px;
+
+        padding:15px;
+
+        transform:none;
+
+        display:none;
+
+        opacity:1;
+
+        visibility:visible;
+
+        pointer-events:auto;
+
+        box-shadow:none;
+
+        border-radius:15px;
+
+    }
+
+
+    .menu-popup-toggle:checked
+    ~ .menu-popup{
+
+        display:block;
+
+        transform:none;
+
+    }
+
+
+    .menu-popup::after{
+
+        display:none;
+
+    }
+
+
+    .menu-popup::before{
+
+        display:none;
+
+    }
+
+
+    .menu-option{
+
+        padding:13px;
+
+    }
+
+
+    .menu-option-icon{
+
+        width:45px;
+
+        height:45px;
+
+        min-width:45px;
+
+        font-size:18px;
+
+    }
+
+
+    .menu-option-content h3{
+
+        font-size:1rem;
+
+    }
+
+
+    .menu-option-content p{
+
+        font-size:.75rem;
+
+    }
+
+}

@@ -1,0 +1,189 @@
+/*=========================================
+            ROOT VARIABLES
+=========================================*/
+
+:root{
+
+    /*=====================================
+              PRIMARY COLORS
+    =====================================*/
+
+    --primary-color:#6D071A;          /* Royal Maroon */
+    --primary-dark:#4A0411;
+    --primary-light:#8B1027;
+
+
+    /*=====================================
+              SECONDARY COLORS
+    =====================================*/
+
+    --secondary-color:#C8A14D;        /* Royal Gold */
+    --secondary-dark:#A67C1F;
+    --secondary-light:#E5C77A;
+
+
+    /*=====================================
+              BACKGROUND COLORS
+    =====================================*/
+
+    --bg-color:#FFFDF8;
+    --bg-light:#FCF7EF;
+    --bg-dark:#F3ECE0;
+
+    --cream:#FFF8EC;
+    --cream-light:#FFFCF7;
+    --cream-dark:#F6EEDF;
+
+
+    /*=====================================
+                TEXT COLORS
+    =====================================*/
+
+    --text-dark:#222222;
+    --text-light:#555555;
+    --text-gray:#777777;
+    --text-white:#ffffff;
+
+
+    /*=====================================
+             BORDER COLORS
+    =====================================*/
+
+    --border-color:#E8DED1;
+    --border-light:#F2ECE2;
+
+
+    /*=====================================
+             BUTTON COLORS
+    =====================================*/
+
+    --btn-primary:var(--primary-color);
+    --btn-primary-hover:var(--primary-dark);
+
+    --btn-secondary:var(--secondary-color);
+    --btn-secondary-hover:var(--secondary-dark);
+
+
+    /*=====================================
+                STATUS COLORS
+    =====================================*/
+
+    --success:#16A34A;
+    --warning:#F59E0B;
+    --danger:#DC2626;
+    --info:#0284C7;
+
+
+    /*=====================================
+                SHADOWS
+    =====================================*/
+
+    --shadow-sm:0 5px 15px rgba(0,0,0,.08);
+
+    --shadow-md:0 12px 30px rgba(0,0,0,.12);
+
+    --shadow-lg:0 20px 50px rgba(0,0,0,.18);
+
+    --shadow-gold:0 10px 30px rgba(200,161,77,.30);
+
+    --shadow-maroon:0 10px 30px rgba(109,7,26,.20);
+
+
+    /*=====================================
+                BORDER RADIUS
+    =====================================*/
+
+    --radius-xs:5px;
+    --radius-sm:10px;
+    --radius-md:15px;
+    --radius-lg:20px;
+    --radius-xl:30px;
+    --radius-pill:50px;
+    --radius-circle:50%;
+
+
+    /*=====================================
+                 FONT FAMILY
+    =====================================*/
+
+    --heading-font:'Playfair Display', serif;
+    --body-font:'Poppins', sans-serif;
+
+
+    /*=====================================
+                 FONT SIZE
+    =====================================*/
+
+    --fs-xs:.75rem;
+    --fs-sm:.875rem;
+    --fs-base:1rem;
+    --fs-md:1.125rem;
+    --fs-lg:1.25rem;
+    --fs-xl:1.5rem;
+    --fs-2xl:2rem;
+    --fs-3xl:2.75rem;
+    --fs-4xl:3.5rem;
+
+
+    /*=====================================
+               FONT WEIGHT
+    =====================================*/
+
+    --fw-light:300;
+    --fw-regular:400;
+    --fw-medium:500;
+    --fw-semibold:600;
+    --fw-bold:700;
+    --fw-black:800;
+
+
+    /*=====================================
+               TRANSITIONS
+    =====================================*/
+
+    --transition-fast:.3s ease;
+    --transition-normal:.4s ease;
+    --transition-slow:.6s ease;
+
+
+    /*=====================================
+                HEADER
+    =====================================*/
+
+    --header-height:90px;
+
+
+    /*=====================================
+                CONTAINER
+    =====================================*/
+
+    --container-width:1320px;
+
+
+    /*=====================================
+                GRADIENTS
+    =====================================*/
+
+    --gradient-primary:
+        linear-gradient(
+            135deg,
+            #6D071A,
+            #8B1027
+        );
+
+    --gradient-gold:
+        linear-gradient(
+            135deg,
+            #C8A14D,
+            #E5C77A
+        );
+
+    --gradient-premium:
+        linear-gradient(
+            135deg,
+            #6D071A 0%,
+            #8B1027 50%,
+            #C8A14D 100%
+        );
+
+}
